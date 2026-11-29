@@ -1,18 +1,11 @@
 {
-  "minedAt": "2026-11-29T07:22:11.841Z",
+  "minedAt": "2026-11-29T20:28:35.799Z",
   "distTags": {
     "next": "0.2.2-rc.5",
     "latest": "0.2.2-rc.5",
     "alpha": "0.2.3-alpha.3"
   },
   "distTagChanged": false,
-  "newOrChangedDiscussions": 1,
-  "signals": [
-    {
-      "id": "disc-42",
-      "title": "粘贴文本优化",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/42",
-      "updatedAt": "2026-10-11T23:44:57Z"
-    }
-  ]
+  "newOrChangedDiscussions": 0,
+  "signals": []
 }

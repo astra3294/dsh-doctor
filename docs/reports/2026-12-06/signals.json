@@ -1,11 +1,18 @@
 {
-  "minedAt": "2026-12-06T07:27:25.167Z",
+  "minedAt": "2026-12-06T20:28:00.274Z",
   "distTags": {
     "next": "0.2.2-rc.5",
     "latest": "0.2.2-rc.5",
     "alpha": "0.2.3-alpha.4"
   },
   "distTagChanged": false,
-  "newOrChangedDiscussions": 0,
-  "signals": []
+  "newOrChangedDiscussions": 1,
+  "signals": [
+    {
+      "id": "disc-13",
+      "title": "好棒",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/13",
+      "updatedAt": "2026-12-06T15:48:44Z"
+    }
+  ]
 }

@@ -1,11 +1,11 @@
 {
-  "minedAt": "2026-12-26T12:57:49.043Z",
+  "minedAt": "2026-12-26T21:46:29.278Z",
   "distTags": {
     "latest": "0.3.0-rc.5",
-    "next": "0.3.0-rc.5",
-    "alpha": "0.4.0-alpha.2"
+    "next": "0.4.0-rc.1",
+    "alpha": "0.4.0-alpha.3"
   },
-  "distTagChanged": true,
+  "distTagChanged": false,
   "newOrChangedDiscussions": 0,
   "signals": []
 }

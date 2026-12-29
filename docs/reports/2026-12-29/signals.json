@@ -1,0 +1,12 @@
+{
+  "minedAt": "2026-12-29T07:01:16.420Z",
+  "distTags": {
+    "latest": "0.4.0-rc.1",
+    "alpha": "0.4.0-alpha.3",
+    "next": "0.4.0-rc.1",
+    "stage": "0.0.0-stage.1"
+  },
+  "distTagChanged": false,
+  "newOrChangedDiscussions": 0,
+  "signals": []
+}

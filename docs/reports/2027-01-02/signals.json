@@ -1,5 +1,5 @@
 {
-  "minedAt": "2027-01-02T06:04:32.497Z",
+  "minedAt": "2027-01-02T13:38:37.794Z",
   "distTags": {
     "stage": "0.0.0-stage.1",
     "latest": "0.4.0-rc.2",
@@ -7,6 +7,13 @@
     "alpha": "0.4.1-alpha.2"
   },
   "distTagChanged": false,
-  "newOrChangedDiscussions": 0,
-  "signals": []
+  "newOrChangedDiscussions": 1,
+  "signals": [
+    {
+      "id": "disc-113",
+      "title": "dsh web 在 macOS arm64 上无法通过常规入口启动（--expose-internals is required for HMR service）",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/113",
+      "updatedAt": "2026-09-30T07:51:09Z"
+    }
+  ]
 }
